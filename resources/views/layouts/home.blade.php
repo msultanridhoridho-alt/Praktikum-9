@@ -1,4 +1,4 @@
-@extends('layouts.index')
+@extends('layouts.app')
 @section('content')
 <div class="card text-center">
   <div class="card-header text-bg-primary">
